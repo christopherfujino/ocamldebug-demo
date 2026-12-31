@@ -1,0 +1,5 @@
+(executable
+ (public_name ocamldebug-demo)
+ (name main)
+ (libraries ocamldebug_demo)
+ (modes byte))
